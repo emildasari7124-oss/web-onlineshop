@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak — FlowerChic</title>
+<meta name="description" content="Hubungi FlowerChic untuk pemesanan dan konsultasi rangkaian bunga custom.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="container nav">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Logo FlowerChic"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="produk.html">Produk</a>
+      <a href="pesan.html">Pesan</a></li>
+      <li><a href="pesan.html">Pesan</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html" class="active">Kontak</a></li>
+      <li><a href="pesanan.html">Pesan</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="produk.html" class="btn btn-primary">Belanja Sekarang</a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero container">
+    <span class="eyebrow" style="justify-content:center; width:100%;">Hubungi Kami</span>
+    <h1>Ada yang bisa kami bantu?</h1>
+    <p>Punya pertanyaan seputar pesanan atau ingin rangkaian custom? Kirim pesan, kami balas secepatnya.</p>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container kontak-wrap">
+
+      <div class="kontak-info reveal">
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Alamat Toko</h4>
+            <p>Jl. Melati Indah No. 12, Semarang, Jawa Tengah</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Telepon / WhatsApp</h4>
+            <p>+62 812-3456-789</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Email</h4>
+            <p>hello@flowerchic.id</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Jam Operasional</h4>
+            <p>Setiap hari, 08.00 – 20.00 WIB</p>
+          </div>
+        </div>
+
+        <div class="map-box">
+          <span>🌸 Peta lokasi toko dapat ditambahkan di sini<br>(embed Google Maps)</span>
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <h3 style="margin-bottom:20px;">Kirim Pesan</h3>
+        <form id="kontak-form">
+          <div class="form-row">
+            <div class="field">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama kamu" required>
+            </div>
+            <div class="field">
+              <label for="telepon">No. Telepon</label>
+              <input type="tel" id="telepon" name="telepon" placeholder="08xx-xxxx-xxxx" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+          </div>
+          <div class="field">
+            <label for="kategori">Untuk Momen Apa?</label>
+            <select id="kategori" name="kategori">
+              <option>Ulang Tahun</option>
+              <option>Wisuda</option>
+              <option>Ucapan Cinta</option>
+              <option>Duka Cita</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" placeholder="Ceritakan kebutuhan rangkaian bungamu..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Kirim Pesan</button>
+          <p id="kontak-msg" class="form-msg"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><img src="assets/logo.png" alt="Logo FlowerChic"></div>
+      <p>Toko bunga online terpercaya untuk setiap momen spesialmu. Segar, elegan, dan penuh makna.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigasi</h5>
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+    <div class="footer-col">
+      <h5>Kategori</h5>
+      <a href="produk.html">Ulang Tahun</a>
+      <a href="produk.html">Wisuda</a>
+      <a href="produk.html">Ucapan Cinta</a>
+      <a href="produk.html">Duka Cita</a>
+    </div>
+    <div class="footer-col">
+      <h5>Hubungi Kami</h5>
+      <a href="tel:+628123456789">+62 812-3456-789</a>
+      <a href="mailto:hello@flowerchic.id">hello@flowerchic.id</a>
+      <a href="kontak.html">Semarang, Indonesia</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year></span> FlowerChic. Semua hak cipta dilindungi.</span>
+    <span>Dibuat dengan 🌸 untuk Tugas UAS</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produk — FlowerChic</title>
+<meta name="description" content="Jelajahi koleksi buket dan rangkaian bunga FlowerChic untuk setiap momen.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="container nav">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Logo FlowerChic">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="produk.html" class="active">Produk</a></li>
+      <li><a href="pesan.html">Pesan</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="pesanan.html">Pesan</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="kontak.html" class="btn btn-primary">Pesan Custom</a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero container">
+    <span class="eyebrow" style="justify-content:center; width:100%;">Katalog Kami</span>
+    <h1>Semua bunga, semua cerita</h1>
+    <p>Pilih rangkaian sesuai momen yang ingin kamu rayakan. Semua buket dirangkai fresh di hari yang sama.</p>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="semua">Semua</button>
+        <button class="filter-btn" data-filter="ulang-tahun">Ulang Tahun</button>
+        <button class="filter-btn" data-filter="wisuda">Wisuda</button>
+        <button class="filter-btn" data-filter="cinta">Ucapan Cinta</button>
+        <button class="filter-btn" data-filter="duka">Duka Cita</button>
+      </div>
+
+      <div class="produk-grid">
+
+        <div class="produk-card reveal" data-kategori="cinta">
+          <div class="produk-thumb"><span class="produk-tag">Terlaris</span><div class="bouquet" data-bouquet="bloom-pink"></div></div>
+          <div class="produk-body">
+            <h4>Bloom Pink Elegance</h4>
+            <p>Mawar soft pink dipadu baby breath putih lembut.</p>
+            <div class="produk-foot"><span class="produk-price">Rp185.000</span><div class="produk-actions"><a href="pesanan.html?produk=Bloom%20Pink%20Elegance" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=Bloom%20Pink%20Elegance" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+        <div class="produk-card reveal" data-kategori="ulang-tahun">
+          <div class="produk-thumb"><div class="bouquet" data-bouquet="sunny-chic"></div></div>
+          <div class="produk-body">
+            <h4>Sunny Chic Bouquet</h4>
+            <p>Sunflower ceria untuk hari yang penuh semangat.</p>
+            <div class="produk-foot"><span class="produk-price">Rp165.000</span><div class="produk-actions"><a href="pesanan.html?produk=Sunny%20Chic%20Bouquet" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=Sunny%20Chic%20Bouquet" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+        <div class="produk-card reveal" data-kategori="wisuda">
+          <div class="produk-thumb"><span class="produk-tag">Baru</span><div class="bouquet" data-bouquet="rustic-brown"></div></div>
+          <div class="produk-body">
+            <h4>Rustic Brown Charm</h4>
+            <p>Mawar terracotta dan dedaunan kering bergaya minimalis.</p>
+            <div class="produk-foot"><span class="produk-price">Rp210.000</span><div class="produk-actions"><a href="pesanan.html?produk=Rustic%20Brown%20Charm" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=Rustic%20Brown%20Charm" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+        <div class="produk-card reveal" data-kategori="cinta">
+          <div class="produk-thumb"><div class="bouquet" data-bouquet="sweet-confession"></div></div>
+          <div class="produk-body">
+            <h4>Sweet Confession</h4>
+            <p>12 tangkai mawar merah muda dalam wrapping mewah.</p>
+            <div class="produk-foot"><span class="produk-price">Rp230.000</span><div class="produk-actions"><a href="pesanan.html?produk=Sweet%20Confession" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=Sweet%20Confession" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+        <div class="produk-card reveal" data-kategori="duka">
+          <div class="produk-thumb"><div class="bouquet" data-bouquet="white-serenity"></div></div>
+          <div class="produk-body">
+            <h4>White Serenity</h4>
+            <p>Rangkaian lily putih dan daun eucalyptus, tenang dan syahdu.</p>
+            <div class="produk-foot"><span class="produk-price">Rp250.000</span><div class="produk-actions"><a href="pesanan.html?produk=White%20Serenity" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=White%20Serenity" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+        <div class="produk-card reveal" data-kategori="wisuda">
+          <div class="produk-thumb"><div class="bouquet" data-bouquet="golden-achievement"></div></div>
+          <div class="produk-body">
+            <h4>Golden Achievement</h4>
+            <p>Bunga matahari & krisan kuning, simbol pencapaian.</p>
+            <div class="produk-foot"><span class="produk-price">Rp195.000</span><div class="produk-actions"><a href="pesanan.html?produk=Golden%20Achievement" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=Golden%20Achievement" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+        <div class="produk-card reveal" data-kategori="ulang-tahun">
+          <div class="produk-thumb"><span class="produk-tag">Favorit</span><div class="bouquet" data-bouquet="pastel-mix"></div></div>
+          <div class="produk-body">
+            <h4>Pastel Party Mix</h4>
+            <p>Kombinasi warna pastel ceria dalam satu genggaman buket.</p>
+            <div class="produk-foot"><span class="produk-price">Rp175.000</span><div class="produk-actions"><a href="pesanan.html?produk=Pastel%20Party%20Mix" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=Pastel%20Party%20Mix" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+        <div class="produk-card reveal" data-kategori="cinta">
+          <div class="produk-thumb"><div class="bouquet" data-bouquet="blush-romance"></div></div>
+          <div class="produk-body">
+            <h4>Blush Romance</h4>
+            <p>Mawar blush pink dengan sentuhan pita coklat elegan.</p>
+            <div class="produk-foot"><span class="produk-price">Rp220.000</span><div class="produk-actions"><a href="pesanan.html?produk=Blush%20Romance" class="produk-order">Pesan</a><button class="produk-add" aria-label="Tambah ke keranjang">+</button></div>
+            <a href="pesan.html?produk=Blush%20Romance" class="produk-order-link">Pesan Sekarang →</a>
+          </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <h3>Nggak nemu yang pas?</h3>
+          <p>Kami bisa buatkan rangkaian custom sesuai warna dan budget-mu.</p>
+        </div>
+        <a href="kontak.html" class="btn" style="background:var(--brown); color:#fff;">Konsultasi Gratis</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><img src="assets/logo.png" alt="Logo FlowerChic"></div>
+      <p>Toko bunga online terpercaya untuk setiap momen spesialmu. Segar, elegan, dan penuh makna.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigasi</h5>
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="pesan.html">Pesan</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+    <div class="footer-col">
+      <h5>Kategori</h5>
+      <a href="produk.html">Ulang Tahun</a>
+      <a href="produk.html">Wisuda</a>
+      <a href="produk.html">Ucapan Cinta</a>
+      <a href="produk.html">Duka Cita</a>
+    </div>
+    <div class="footer-col">
+      <h5>Hubungi Kami</h5>
+      <a href="tel:+628123456789">+62 812-3456-789</a>
+      <a href="mailto:hello@flowerchic.id">hello@flowerchic.id</a>
+      <a href="kontak.html">Semarang, Indonesia</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year></span> FlowerChic. Semua hak cipta dilindungi.</span>
+    <span>Dibuat dengan 🌸 untuk Tugas UAS</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

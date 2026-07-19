@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesan Bunga — FlowerChic</title>
+<meta name="description" content="Form pemesanan bunga FlowerChic. Pilih produk, isi data pengiriman, dan kirim pesananmu.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="container nav">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Logo FlowerChic"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="pesan.html" class="active">Pesan</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="produk.html" class="btn btn-primary">Lihat Produk</a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero container">
+    <span class="eyebrow" style="justify-content:center; width:100%;">Form Pemesanan</span>
+    <h1>Pesan bunga favoritmu</h1>
+    <p>Lengkapi data di bawah ini. Total harga terhitung otomatis, lalu pesanan bisa langsung dikirim ke WhatsApp admin kami.</p>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container kontak-wrap">
+
+      <div class="kontak-info reveal">
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Cara Kerja Pemesanan</h4>
+            <p>Isi form → cek ringkasan &amp; total harga → klik "Pesan via WhatsApp" → chat otomatis terisi lalu kirim ke admin kami untuk konfirmasi &amp; pembayaran.</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Estimasi Pengiriman</h4>
+            <p>Area Semarang &amp; sekitarnya: 2–4 jam. Luar kota: 1–2 hari kerja.</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Metode Pembayaran</h4>
+            <p>Transfer Bank, E-Wallet (QRIS/OVO/GoPay), atau Bayar di Tempat (COD area tertentu).</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><div class="flower" data-flower="pink"></div></div>
+          <div>
+            <h4>Butuh Bantuan?</h4>
+            <p>Hubungi +62 812-3456-789 kalau ada pertanyaan sebelum memesan.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <h3 style="margin-bottom:20px;">Detail Pesanan</h3>
+        <form id="pesan-form">
+
+          <div class="field">
+            <label for="produk-pilihan">Pilih Produk</label>
+            <select id="produk-pilihan" name="produk" required>
+              <option value="" data-harga="0">-- Pilih rangkaian bunga --</option>
+              <option value="Bloom Pink Elegance" data-harga="185000">Bloom Pink Elegance — Rp185.000</option>
+              <option value="Sunny Chic Bouquet" data-harga="165000">Sunny Chic Bouquet — Rp165.000</option>
+              <option value="Rustic Brown Charm" data-harga="210000">Rustic Brown Charm — Rp210.000</option>
+              <option value="Sweet Confession" data-harga="230000">Sweet Confession — Rp230.000</option>
+              <option value="White Serenity" data-harga="250000">White Serenity — Rp250.000</option>
+              <option value="Golden Achievement" data-harga="195000">Golden Achievement — Rp195.000</option>
+              <option value="Pastel Party Mix" data-harga="175000">Pastel Party Mix — Rp175.000</option>
+              <option value="Blush Romance" data-harga="220000">Blush Romance — Rp220.000</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="jumlah">Jumlah</label>
+              <input type="number" id="jumlah" name="jumlah" value="1" min="1" required>
+            </div>
+            <div class="field">
+              <label for="tanggal">Tanggal Pengiriman</label>
+              <input type="date" id="tanggal" name="tanggal" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Metode Pengiriman</label>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="pengiriman" value="diantar" data-ongkir="15000" checked>
+                <span>Diantar ke alamat — ongkir Rp15.000</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="pengiriman" value="ambil" data-ongkir="0">
+                <span>Ambil sendiri di toko — gratis</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field" id="alamat-field">
+            <label for="alamat">Alamat Pengiriman</label>
+            <input type="text" id="alamat" name="alamat" placeholder="Nama jalan, nomor rumah, kecamatan, kota">
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="nama">Nama Pemesan</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama kamu" required>
+            </div>
+            <div class="field">
+              <label for="telepon">No. WhatsApp</label>
+              <input type="tel" id="telepon" name="telepon" placeholder="08xx-xxxx-xxxx" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Metode Pembayaran</label>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="pembayaran" value="Transfer Bank" checked>
+                <span>Transfer Bank</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="pembayaran" value="E-Wallet (QRIS/OVO/GoPay)">
+                <span>E-Wallet (QRIS/OVO/GoPay)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="pembayaran" value="COD (Bayar di Tempat)">
+                <span>COD (Bayar di Tempat)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="ucapan">Pesan di Kartu Ucapan (opsional)</label>
+            <textarea id="ucapan" name="ucapan" placeholder="Contoh: Selamat ulang tahun, semoga selalu bahagia!"></textarea>
+          </div>
+
+          <div class="order-summary" id="order-summary">
+            <div class="row"><span>Subtotal</span><span id="sum-subtotal">Rp0</span></div>
+            <div class="row"><span>Ongkos Kirim</span><span id="sum-ongkir">Rp15.000</span></div>
+            <div class="row total"><span>Total</span><span id="sum-total">Rp0</span></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Pesan via WhatsApp</button>
+          <p id="pesan-msg" class="form-msg"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand"><img src="assets/logo.png" alt="Logo FlowerChic"></div>
+      <p>Toko bunga online terpercaya untuk setiap momen spesialmu. Segar, elegan, dan penuh makna.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigasi</h5>
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="pesan.html">Pesan</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+    <div class="footer-col">
+      <h5>Kategori</h5>
+      <a href="produk.html">Ulang Tahun</a>
+      <a href="produk.html">Wisuda</a>
+      <a href="produk.html">Ucapan Cinta</a>
+      <a href="produk.html">Duka Cita</a>
+    </div>
+    <div class="footer-col">
+      <h5>Hubungi Kami</h5>
+      <a href="tel:+628123456789">+62 812-3456-789</a>
+      <a href="mailto:hello@flowerchic.id">hello@flowerchic.id</a>
+      <a href="kontak.html">Semarang, Indonesia</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year></span> FlowerChic. Semua hak cipta dilindungi.</span>
+    <span>Dibuat dengan 🌸 untuk Tugas UAS</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
